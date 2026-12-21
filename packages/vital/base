@@ -65,6 +65,7 @@ GhostBSD-newsyslog
 GhostBSD-nvme-tools
 GhostBSD-openssl
 GhostBSD-openssl-lib
+GhostBSD-pam
 GhostBSD-periodic
 GhostBSD-pkg-bootstrap
 GhostBSD-rc
