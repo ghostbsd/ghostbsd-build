@@ -84,6 +84,7 @@ GhostBSD-nvme-tools
 GhostBSD-openssl
 GhostBSD-openssl-dev
 GhostBSD-openssl-lib
+GhostBSD-pam
 GhostBSD-periodic
 GhostBSD-pkg-bootstrap
 GhostBSD-rc
