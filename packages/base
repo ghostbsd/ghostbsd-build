@@ -5,6 +5,7 @@ GhostBSD-audit-lib
 GhostBSD-blocklist
 GhostBSD-blocklist-lib32
 GhostBSD-bluetooth
+GhostBSD-bmake
 GhostBSD-bootloader
 GhostBSD-bsdconfig
 GhostBSD-bzip2
