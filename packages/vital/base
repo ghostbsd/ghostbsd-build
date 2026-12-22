@@ -1,5 +1,6 @@
 GhostBSD-acpi
 GhostBSD-bluetooth
+GhostBSD-bmake
 GhostBSD-bootloader
 GhostBSD-caroot
 GhostBSD-certctl
